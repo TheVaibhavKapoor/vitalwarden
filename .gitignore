@@ -2,8 +2,11 @@ __pycache__/
 *.egg-info/
 build/
 dist/
+_site/
 .venv/
 data/
 demo-data/
-brief.md
+brief.*
 .state.json
+*.bak
+*.tmp

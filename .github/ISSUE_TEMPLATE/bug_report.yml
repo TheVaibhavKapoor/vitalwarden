@@ -1,0 +1,11 @@
+name: Bug report
+description: Something does not work
+labels: [bug]
+body:
+  - type: textarea
+    attributes: {label: What happened, description: Include the command and the full message.}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Example data, description: Fictional data only. Never paste personal or customer data.}
+  - type: input
+    attributes: {label: Version and system}
