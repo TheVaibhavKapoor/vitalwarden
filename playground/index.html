@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval' 'unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; frame-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="description" content="The agent that watches your health habits. Free playground that runs in your browser.">
+<title>vitalwarden playground</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-name="vitalwarden">
+<header>
+  <h1>vitalwarden</h1>
+  <p>The agent that watches your health habits. Free, no sign-up. <strong>Your data is processed in this browser tab and is not uploaded.</strong></p>
+  <nav><a href="https://github.com/TheVaibhavKapoor/vitalwarden">GitHub: star, install, contribute</a> <a href="../dealwarden/">dealwarden</a> <a href="../socialwarden/">socialwarden</a> <a href="../lifewarden/">lifewarden</a></nav>
+</header>
+<main>
+  <section>
+    <h2>1. Your data</h2>
+    <p>Sample data is loaded. Edit it, paste your own CSV, or open a file.</p>
+    <div id="inputs"></div>
+    <div class="row">
+      <button id="run" disabled>Run agent</button>
+      <button id="reset" disabled>Reset sample</button>
+      <button id="download" disabled>Download dashboard</button>
+    </div>
+    <p id="status" role="status">Loading Python in your browser (first visit can take a little while)...</p>
+  </section>
+  <section>
+    <h2>2. Your brief</h2>
+    <iframe id="result" title="Dashboard" sandbox></iframe>
+  </section>
+</main>
+<footer>Not medical advice. Python runs through <a href="https://pyodide.org">Pyodide</a>, downloaded from jsDelivr. MIT licensed.</footer>
+<script src="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
