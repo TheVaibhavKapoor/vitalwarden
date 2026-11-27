@@ -6,7 +6,7 @@ _site/
 .venv/
 data/
 demo-data/
-brief.*
+/brief.*
 .state.json
 *.bak
 *.tmp
